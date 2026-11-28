@@ -1,0 +1,16 @@
+DepartmentID,DepartmentName,Location,CostCenter,AnnualBudgetINR
+1,Human Resources,Hyderabad,HR-CC01,8500000
+2,Finance,Mumbai,FIN-CC02,12500000
+3,Information Technology,Bengaluru,IT-CC03,42000000
+4,Sales,Delhi,SAL-CC04,28000000
+5,Marketing,Hyderabad,MKT-CC05,16500000
+6,Operations,Pune,OPS-CC06,22000000
+7,Customer Support,Chennai,CS-CC07,14500000
+8,Research and Development,Bengaluru,RD-CC08,31000000
+9,Legal,Mumbai,LEG-CC09,9000000
+10,Procurement,Pune,PRO-CC10,11000000
+11,Product Management,Bengaluru,PM-CC11,19500000
+12,Quality Assurance,Hyderabad,QA-CC12,13500000
+13,Business Intelligence,Delhi,BI-CC13,17500000
+14,Administration,Chennai,ADM-CC14,7500000
+15,Learning and Development,Hyderabad,LD-CC15,8000000

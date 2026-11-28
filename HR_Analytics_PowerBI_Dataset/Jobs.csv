@@ -1,0 +1,40 @@
+﻿JobID,JobTitle,JobLevel,DepartmentID,JobFamily,SalaryBandMinINR,SalaryBandMaxINR
+101,HR Executive,2,1,Executive,450000,850000
+102,HR Manager,4,1,Manager,1000000,1800000
+103,Talent Acquisition Specialist,2,1,Specialist,450000,850000
+201,Accountant,2,2,Accountant,450000,850000
+202,Finance Manager,4,2,Manager,1000000,1800000
+203,Financial Analyst,3,2,Analyst,700000,1250000
+301,Data Analyst,2,3,Analyst,450000,850000
+302,Software Engineer,2,3,Engineer,450000,850000
+303,IT Manager,4,3,Manager,1000000,1800000
+304,Cloud Engineer,3,3,Engineer,700000,1250000
+401,Sales Executive,1,4,Executive,300000,550000
+402,Sales Manager,4,4,Manager,1000000,1800000
+403,Account Manager,3,4,Manager,700000,1250000
+501,Marketing Analyst,2,5,Analyst,450000,850000
+502,Marketing Manager,4,5,Manager,1000000,1800000
+503,Content Strategist,2,5,Strategist,450000,850000
+601,Operations Executive,1,6,Executive,300000,550000
+602,Operations Manager,4,6,Manager,1000000,1800000
+603,Process Analyst,2,6,Analyst,450000,850000
+701,Support Associate,1,7,Associate,300000,550000
+702,Support Lead,3,7,Lead,700000,1250000
+703,Customer Success Manager,4,7,Manager,1000000,1800000
+801,Research Analyst,2,8,Analyst,450000,850000
+802,Research Manager,4,8,Manager,1000000,1800000
+803,Data Scientist,3,8,Scientist,700000,1250000
+901,Legal Associate,2,9,Associate,450000,850000
+902,Legal Counsel,4,9,Counsel,1000000,1800000
+1001,Procurement Executive,1,10,Executive,300000,550000
+1002,Procurement Manager,4,10,Manager,1000000,1800000
+1101,Product Analyst,2,11,Analyst,450000,850000
+1102,Product Manager,4,11,Manager,1000000,1800000
+1201,QA Analyst,2,12,Analyst,450000,850000
+1202,QA Manager,4,12,Manager,1000000,1800000
+1301,BI Analyst,2,13,Analyst,450000,850000
+1302,BI Manager,4,13,Manager,1000000,1800000
+1401,Admin Executive,1,14,Executive,300000,550000
+1402,Facilities Manager,3,14,Manager,700000,1250000
+1501,L&D Specialist,2,15,Specialist,450000,850000
+1502,Training Manager,4,15,Manager,1000000,1800000
