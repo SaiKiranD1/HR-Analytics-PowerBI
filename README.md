@@ -64,6 +64,14 @@ The project uses HR-related datasets, including:
 - Jobs
 - Performance
 
+DASHBOARD PREVIEW
+
+1.HR OVERVIEW
+
+2.EMPLOYEE INSIGHTS
+
+3.PERFORMANCE AND ATTRITION ANALYSIS
+
 🚀 How to Use This Project
 
 1. Clone or download this repository.
